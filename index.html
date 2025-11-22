@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Om Prakash Mohanta - Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <a href="#home">OM<span>.</span></a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">
+                    Hi, I'm <span class="gradient-text">Om Prakash Mohanta</span>
+                </h1>
+                <p class="hero-subtitle">
+                    <span class="typing-text"></span>
+                </p>
+                <p class="hero-description">
+                    DevOps and Cloud Engineer experienced in AWS, Kubernetes, CI/CD automation, and observability. 
+                    Achieved 20% AWS cost reduction and 35% faster deployments by building secure, scalable cloud systems. 
+                    Skilled in automation scripting, cloud-native infrastructure, and AI-integrated solutions.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn btn-primary">Get In Touch</a>
+                    <a href="Om PrakashMohanta Resume.pdf" class="btn btn-secondary" download>Download CV</a>
+                </div>
+                <div class="social-links">
+                    <a href="https://github.com/PikunMohanta" target="_blank"><i class="fab fa-github"></i></a>
+                    <a href="https://linkedin.com/in/om-prakash-mohanta" target="_blank"><i class="fab fa-linkedin"></i></a>
+                    <a href="https://x.com/PikunMohanta" target="_blank"><i class="fab fa-x-twitter"></i></a>
+                    <a href="mailto:pikunmohanta50@gmail.com"><i class="fas fa-envelope"></i></a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="image-wrapper">
+                    <div class="floating-card card-1"><i class="fas fa-code"></i></div>
+                    <div class="floating-card card-2"><i class="fas fa-laptop-code"></i></div>
+                    <div class="floating-card card-3"><i class="fas fa-database"></i></div>
+                    <div class="floating-card card-4"><i class="fas fa-brain"></i></div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About <span>Me</span></h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>
+                        I'm a DevOps and Cloud Engineer at GoDigit Life Insurance with expertise in AWS, 
+                        Kubernetes, and CI/CD automation. I've achieved significant results including 20% AWS 
+                        cost reduction and 35% faster deployments through automation and optimization.
+                    </p>
+                    <p>
+                        With a strong foundation in cloud-native infrastructure, I specialize in building 
+                        secure, scalable systems and implementing observability solutions. I'm passionate about 
+                        automation, infrastructure as code, and AI-integrated cloud solutions.
+                    </p>
+                    <div class="about-stats">
+                        <div class="stat-item">
+                            <span class="stat-number" data-target="20">0</span>
+                            <span class="stat-label">Cost Reduction %</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number" data-target="90">0</span>
+                            <span class="stat-label">Uptime Achieved %</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number" data-target="80">0</span>
+                            <span class="stat-label">Automation Efficiency %</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title">Technical <span>Skills</span></h2>
+            <div class="skills-content">
+                <div class="skill-category">
+                    <h3><i class="fas fa-cloud"></i> Cloud & DevOps</h3>
+                    <div class="skills-grid">
+                        <div class="skill-item">
+                            <div class="skill-icon"><i class="fab fa-aws"></i></div>
+                            <span>AWS (EC2, S3, EKS)</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="90"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon"><i class="fas fa-dharmachakra"></i></div>
+                            <span>Kubernetes & Helm</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="85"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon"><i class="fab fa-docker"></i></div>
+                            <span>Docker</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="90"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon"><i class="fas fa-code-branch"></i></div>
+                            <span>Terraform & Jenkins</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="85"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3><i class="fas fa-brain"></i> Data Science & ML</h3>
+                    <div class="skills-grid">
+                        <div class="skill-item">
+                            <div class="skill-icon"><i class="fab fa-python"></i></div>
+                            <span>Python (Pandas, NumPy)</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="90"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon"><i class="fas fa-project-diagram"></i></div>
+                            <span>TensorFlow & PyTorch</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="80"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon"><i class="fas fa-chart-bar"></i></div>
+                            <span>Scikit-learn</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="85"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon"><i class="fas fa-wave-square"></i></div>
+                            <span>Matplotlib & Seaborn</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="80"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3><i class="fas fa-robot"></i> NLP & AI Frameworks</h3>
+                    <div class="skills-grid">
+                        <div class="skill-item">
+                            <div class="skill-icon"><i class="fas fa-link"></i></div>
+                            <span>LangChain</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="85"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon"><i class="fas fa-microchip"></i></div>
+                            <span>OpenAI APIs</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="90"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon"><i class="fas fa-database"></i></div>
+                            <span>ChromaDB & FAISS</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="80"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon"><i class="fas fa-file-alt"></i></div>
+                            <span>PyMuPDF & TF-IDF</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="85"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3><i class="fas fa-server"></i> Backend & Monitoring</h3>
+                    <div class="skills-grid">
+                        <div class="skill-item">
+                            <div class="skill-icon"><i class="fas fa-bolt"></i></div>
+                            <span>FastAPI & Flask</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="85"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon"><i class="fas fa-database"></i></div>
+                            <span>PostgreSQL</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="80"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon"><i class="fas fa-chart-line"></i></div>
+                            <span>Prometheus & Grafana</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="85"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon"><i class="fab fa-jira"></i></div>
+                            <span>Jira & Bitbucket</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="90"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="experience">
+        <div class="container">
+            <h2 class="section-title">Experience & <span>Education</span></h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot"><i class="fas fa-briefcase"></i></div>
+                    <div class="timeline-content">
+                        <h3>Graduate Trainee Engineer — Cloud Team</h3>
+                        <h4 style="color: var(--text-secondary); margin-bottom: 0.5rem;">GoDigit Life Insurance</h4>
+                        <span class="timeline-date"><i class="far fa-calendar"></i> Jun 2024 - Present | Pune, India</span>
+                        <p>Managed scalable AWS infrastructure (EC2, S3, VPC, EKS, QuickSight) supporting microservices across multi-account environments.</p>
+                        <ul class="timeline-list">
+                            <li>Deployed and optimized Kubernetes clusters using Helm and CI/CD pipelines, enhancing uptime and reducing pod failures by 80%</li>
+                            <li>Developed an IAM Access Portal (Node.js, REST APIs) and engineered an AI RAG Chatbot (LangChain, Bedrock), streamlining 17+ service requests and reducing manual work by 70%</li>
+                            <li>Implemented governance using AWS Control Tower, IAM, and Service Control Policies (SCPs) to ensure 100% compliance</li>
+                            <li>Optimized AWS cost by decommissioning 150+ unused resources via Python (Boto3) automation, saving 20% in monthly expenses</li>
+                            <li>Established SDLC governance in Jira, configuring custom projects, workflows, statuses, and Agile boards to optimize team visibility</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"><i class="fas fa-graduation-cap"></i></div>
+                    <div class="timeline-content">
+                        <h3>B.Tech in Data Science</h3>
+                        <h4 style="color: var(--text-secondary); margin-bottom: 0.5rem;">C. V. Raman Global University</h4>
+                        <span class="timeline-date"><i class="far fa-calendar"></i> 2020 - 2024 | Bhubaneswar, Odisha</span>
+                        <p>Specialized in Data Science with focus on cloud computing, machine learning, and software engineering.</p>
+                        <ul class="timeline-list">
+                            <li>CGPA: 8.54/10</li>
+                            <li>Published IEEE paper on Fake News Detection achieving 95% accuracy</li>
+                            <li>Relevant coursework: Cloud Computing, ML, DevOps, Data Structures, DBMS</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"><i class="fas fa-school"></i></div>
+                    <div class="timeline-content">
+                        <h3>Class XII (CBSE)</h3>
+                        <h4 style="color: var(--text-secondary); margin-bottom: 0.5rem;">TSG Gurukul</h4>
+                        <span class="timeline-date"><i class="far fa-calendar"></i> 2018 - 2020 | Bhubaneswar, Odisha</span>
+                        <p>Completed higher secondary education with focus on Science and Mathematics.</p>
+                        <ul class="timeline-list">
+                            <li>Percentage: 72%</li>
+                            <li>Strong foundation in Physics, Chemistry, Mathematics</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">Featured <span>Projects</span></h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-overlay">
+                            <a href="#" class="https://pdfpixie.duckdns.org/"><i class="fas fa-external-link-alt"></i></a>
+                            <a href="#" class="https://github.com/PikunMohanta/chatpdf"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>PDFPixie - AI PDF Intelligence Platform</h3>
+                        <p>Engineered a full-stack PDF intelligence platform using React TypeScript and FastAPI, enabling real-time document 
+                           chat through Socket.IO and OpenRouter LLMs, supporting 30+ concurrent sessions.</p>
+                        <div class="project-tags">
+                            <span>React TypeScript</span>
+                            <span>FastAPI</span>
+                            <span>ChromaDB</span>
+                            <span>Docker</span>
+                            <span>AWS S3</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-overlay">
+                            <a href="#" class="https://github.com/PikunMohanta/Fake_News_Detection"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>News Authenticator - Fake News Detection</h3>
+                        <p>Developed a fake news detection system with 95% accuracy using Passive Aggressive Classifier and TF-IDF Vectorizer. 
+                           Created a Flask-based web app for real-time news authenticity verification.</p>
+                        <div class="project-tags">
+                            <span>Python</span>
+                            <span>Scikit-learn</span>
+                            <span>Flask</span>
+                            <span>NLP</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-overlay">
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>IAM Access Portal</h3>
+                        <p>Developed an internal IAM Access Portal using Node.js and REST APIs to streamline service requests, 
+                           reducing manual work by 70% for 17+ different services.</p>
+                        <div class="project-tags">
+                            <span>Node.js</span>
+                            <span>REST API</span>
+                            <span>AWS IAM</span>
+                            <span>Automation</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-overlay">
+                            <a href="#" class="https://github.com/PikunMohanta/House-Prices-Prediction"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>House Price Prediction</h3>
+                        <p>Proficient in regression models and ensemble methods for predicting house sale prices based on 79 property features. 
+                           Proven ability to optimize model performance, achieving superior accuracy and generalization. Adept at handling data cleaning, 
+                           missing value treatment, and outlier detection.</p>
+                        <div class="project-tags">
+                            <span>Python</span>
+                            <span>Pandas</span>
+                            <span>Scikit-learn</span>
+                            <span>Regression Models</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-overlay">
+                            <a href="#" class="https://github.com/PikunMohanta/Breast-Cancer-Detection"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Breast Cancer Detection</h3>
+                        <p>Enhanced the model's performance for classifying breast cancer tumors as benign or malignant by employing comprehensive 
+                           data preprocessing techniques. Optimized model performance by implementing advanced preprocessing including feature scaling 
+                           and dimensionality reduction. Achieved a 20% increase in prediction accuracy and reduced training time by 30%.</p>
+                        <div class="project-tags">
+                            <span>Python</span>
+                            <span>Pandas</span>
+                            <span>NumPy</span>
+                            <span>Scikit-learn</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Get In <span>Touch</span></h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Let's work together!</h3>
+                    <p>I'm always open to discussing new projects, creative ideas, or opportunities to be part of your visions.</p>
+                    
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h4>Email</h4>
+                                <a href="mailto:pikunmohanta50@gmail.com">pikunmohanta50@gmail.com</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <h4>Phone</h4>
+                                <a href="tel:+917684033030">+91 7684033030</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h4>Location</h4>
+                                <p>Pune, India</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="social-links-contact">
+                        <a href="https://github.com/PikunMohanta" target="_blank"><i class="fab fa-github"></i></a>
+                        <a href="https://linkedin.com/in/om-prakash-mohanta" target="_blank"><i class="fab fa-linkedin"></i></a>
+                        <a href="https://x.com/PikunMohanta" target="_blank"><i class="fab fa-x-twitter"></i></a>
+                    </div>
+                </div>
+
+                <form class="contact-form">
+                    <div class="form-group">
+                        <input type="text" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" placeholder="Subject">
+                    </div>
+                    <div class="form-group">
+                        <textarea rows="6" placeholder="Your Message" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Om Prakash Mohanta. All rights reserved.</p>
+            <p>Made with <i class="fas fa-heart"></i> and <i class="fas fa-code"></i></p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
