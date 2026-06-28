@@ -366,9 +366,11 @@ body {
 
 .about-content {
     display: grid;
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: 1fr;
     gap: 4rem;
     align-items: center;
+    max-width: 800px;
+    margin: 0 auto;
 }
 
 .about-text p {
@@ -409,7 +411,11 @@ body {
     margin-bottom: 0.5rem;
 }
 
-.stat-number::after {
+.stat-number.pct::after {
+    content: '%';
+}
+
+.stat-number.count::after {
     content: '+';
 }
 

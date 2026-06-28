@@ -1,10 +1,10 @@
 // ========== Typing Animation ==========
 const typingText = document.querySelector('.typing-text');
 const phrases = [
-    'DevOps Engineer',
-    'Cloud Architect',
-    'Kubernetes Expert',
-    'Automation Specialist'
+    'Cloud & Platform Engineer',
+    'Kubernetes & AWS Expert',
+    'AI & LLM Builder',
+    'Platform Automation Engineer'
 ];
 
 let phraseIndex = 0;
@@ -164,7 +164,7 @@ window.addEventListener('scroll', reveal);
 
 // ========== Intersection Observer for Counters and Skills ==========
 const observerOptions = {
-    threshold: 0.5,
+    threshold: 0.1,
     rootMargin: '0px'
 };
 
